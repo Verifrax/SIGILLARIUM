@@ -1,0 +1,12 @@
+{
+  "schema": "verifrax.host-records.v1",
+  "rule": "Byte-identical copies of files of this repository, placed where the page can read them. Change the source, then copy again.",
+  "files": [
+    {
+      "path": "records/references.json",
+      "source": "archive/references.json",
+      "sha256": "b401a78716f31452bfdced29127c0c5c36b990a04f3aeff1dbf551ecc5576cb3",
+      "bytes": 9387
+    }
+  ]
+}
