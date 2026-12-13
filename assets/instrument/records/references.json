@@ -1,0 +1,229 @@
+{
+  "schema": "verifrax.archive-references.v1",
+  "status": "reference-only",
+  "rule": "Each entry names one file of a Verifrax repository at one commit, with its SHA-256 and size. The file stays in its own repository. This index holds references, never copies, and certifies nothing.",
+  "references": [
+    {
+      "id": "AUTHORITY-0001-VERIFRAX",
+      "kind": "authority object",
+      "repository": "Verifrax/AUCTORISEAL",
+      "commit": "b0de715190857ddc3177e9df2fa685b44bed5acb",
+      "path": "public/authority/AUTHORITY-0001.json",
+      "sha256": "92ce18ee110fb1dc93d2ef87fb8ff51a2cc37c85a332c6b44fc37b4fbf0b4ba7",
+      "bytes": 965,
+      "page": "https://auctoriseal.verifrax.net/#id=AUTHORITY-0001-VERIFRAX"
+    },
+    {
+      "id": "authority-object-0001",
+      "kind": "authority object",
+      "repository": "Verifrax/AUCTORISEAL",
+      "commit": "b0de715190857ddc3177e9df2fa685b44bed5acb",
+      "path": "authorities/current/authority-object-0001.json",
+      "sha256": "f36ba3da626635b0871485b333cf27c486a394347e447ebde58b5cd008e1fe46",
+      "bytes": 1984,
+      "page": "https://auctoriseal.verifrax.net/#id=authority-object-0001"
+    },
+    {
+      "id": "seal_9c1568bb9ef7423283ca56ecdb7dc278",
+      "kind": "authority seal",
+      "repository": "Verifrax/AUCTORISEAL",
+      "commit": "b0de715190857ddc3177e9df2fa685b44bed5acb",
+      "path": "public/seals/seal_9c1568bb9ef7423283ca56ecdb7dc278.json",
+      "sha256": "87f59ef93c0cb807a7de479c6862e4d78f37e3599cb23387437868058ff9be30",
+      "bytes": 509,
+      "page": "https://auctoriseal.verifrax.net/#id=seal_9c1568bb9ef7423283ca56ecdb7dc278"
+    },
+    {
+      "id": "SEAL-0001",
+      "kind": "authority seal",
+      "repository": "Verifrax/AUCTORISEAL",
+      "commit": "b0de715190857ddc3177e9df2fa685b44bed5acb",
+      "path": "public/genesis/SEAL-0001.json",
+      "sha256": "05b27a196325282ba71f17d6ef0d5bf5eda5875e1bf55a13615f60e2121c448e",
+      "bytes": 303,
+      "page": "https://auctoriseal.verifrax.net/#id=SEAL-0001"
+    },
+    {
+      "id": "authority-ledger",
+      "kind": "authority ledger",
+      "repository": "Verifrax/AUCTORISEAL",
+      "commit": "b0de715190857ddc3177e9df2fa685b44bed5acb",
+      "path": "authority-ledger.json",
+      "sha256": "1b915252ccc8ae5d67f83ec310f0320f92667d6c68268ceb71479c31cd09c839",
+      "bytes": 1007,
+      "page": "https://auctoriseal.verifrax.net/#id=evt_SEAL-0001"
+    },
+    {
+      "id": "execution-receipt-0001",
+      "kind": "execution receipt",
+      "repository": "Verifrax/CORPIFORM",
+      "commit": "f05973aa0922a31ef48bc719e76011872613d167",
+      "path": "receipts/current/execution-receipt-0001.json",
+      "sha256": "34605fa63c141b51d3d14b92230b2bb8d3d5744ba1b808b831896a4770c56528",
+      "bytes": 2775,
+      "page": "https://corpiform.verifrax.net/#id=execution-receipt-0001"
+    },
+    {
+      "id": "artifact-0005-execution-status",
+      "kind": "execution record",
+      "repository": "Verifrax/CORPIFORM",
+      "commit": "f05973aa0922a31ef48bc719e76011872613d167",
+      "path": "evidence/artifact-0005/EXECUTION_STATUS.txt",
+      "sha256": "2854279fd6d3980b6d9397d86c8757550db38beb0436675517588fc897bc1dfc",
+      "bytes": 798,
+      "page": "https://corpiform.verifrax.net/#id=artifact-0005"
+    },
+    {
+      "id": "artifact-0005-output",
+      "kind": "execution output",
+      "repository": "Verifrax/CORPIFORM",
+      "commit": "f05973aa0922a31ef48bc719e76011872613d167",
+      "path": "evidence/artifact-0005/output/stdout.txt",
+      "sha256": "3d5a5cf0701ec9de565dea14f56034451d1128de32257f924c2a63492c30be85",
+      "bytes": 285,
+      "page": "https://corpiform.verifrax.net/#id=artifact-0005"
+    },
+    {
+      "id": "cicullis-failure-codes",
+      "kind": "exit-code contract",
+      "repository": "Verifrax/cicullis",
+      "commit": "dab3de0e68ef9de41dc733d6fa694512ef4b7716",
+      "path": "FAILURE_CODES.json",
+      "sha256": "523cb19926d3ebad1dc1ac01d5bd2a240bf61c9d63b2cff7415f50e0d2ab00a3",
+      "bytes": 1128,
+      "page": "https://cicullis.verifrax.net/"
+    },
+    {
+      "id": "cicullis-default-profile",
+      "kind": "gate profile",
+      "repository": "Verifrax/cicullis",
+      "commit": "dab3de0e68ef9de41dc733d6fa694512ef4b7716",
+      "path": "profiles/default.profile",
+      "sha256": "c9e1d0dba15dda78e249dee71cc88f4c7117969c4cd3f424a8ffb6cddf2e88fd",
+      "bytes": 1529,
+      "page": "https://cicullis.verifrax.net/#id=default-profile"
+    },
+    {
+      "id": "sigillarium-test-record",
+      "kind": "archive record",
+      "repository": "Verifrax/SIGILLARIUM",
+      "commit": "54879b2b65050653d02e622af27f0d9c76e0ade3",
+      "path": "public/seal/test.json",
+      "sha256": "4897d1061a96f631edaf60b7efa3ee1d3087de4d748ec520d8f0a1b7528b2847",
+      "bytes": 148
+    },
+    {
+      "id": "admissorium-v050-final-closure-seal-0001",
+      "kind": "status closure seal",
+      "repository": "Verifrax/VERIFRAX-STATUS",
+      "commit": "00ab4a892fffa72edc2899c9e069ac3caf41c9c7",
+      "path": "seals/current/admissorium-v050-final-closure-seal-0001.json",
+      "sha256": "a4891d8acdd71b1366b69bb3fed943c2fcd96c8865fa27912e1e032c63b06d42",
+      "bytes": 2054
+    },
+    {
+      "id": "admissorium-v050-release-seal-0001",
+      "kind": "status closure seal",
+      "repository": "Verifrax/VERIFRAX-STATUS",
+      "commit": "00ab4a892fffa72edc2899c9e069ac3caf41c9c7",
+      "path": "seals/current/admissorium-v050-release-seal-0001.json",
+      "sha256": "5e17453a784d1a3ecae55a929408cc624deb628534e3d6908e2f4362d5032c2d",
+      "bytes": 1460
+    },
+    {
+      "id": "admissorium-v050-terminal-closure-seal-0001",
+      "kind": "status closure seal",
+      "repository": "Verifrax/VERIFRAX-STATUS",
+      "commit": "00ab4a892fffa72edc2899c9e069ac3caf41c9c7",
+      "path": "seals/current/admissorium-v050-terminal-closure-seal-0001.json",
+      "sha256": "a4d030c23969a80cba2888fbbd8a3234dc5ca0e89bfdc794428c4c121a47b1bb",
+      "bytes": 2764
+    },
+    {
+      "id": "admissorium-v060-final-closure-seal-0001",
+      "kind": "status closure seal",
+      "repository": "Verifrax/VERIFRAX-STATUS",
+      "commit": "00ab4a892fffa72edc2899c9e069ac3caf41c9c7",
+      "path": "seals/current/admissorium-v060-final-closure-seal-0001.json",
+      "sha256": "067db0e36f1c693fcdbb01f91243a7c6d79d2c7a7f59e0d4654ec7cfdcef9150",
+      "bytes": 2095
+    },
+    {
+      "id": "admissorium-v060-release-seal-0001",
+      "kind": "status closure seal",
+      "repository": "Verifrax/VERIFRAX-STATUS",
+      "commit": "00ab4a892fffa72edc2899c9e069ac3caf41c9c7",
+      "path": "seals/current/admissorium-v060-release-seal-0001.json",
+      "sha256": "c948695f20f272b2449b3114293d0806722e0435f3105e72ff23609572ecddff",
+      "bytes": 1007
+    },
+    {
+      "id": "admissorium-v060-terminal-closure-seal-0001",
+      "kind": "status closure seal",
+      "repository": "Verifrax/VERIFRAX-STATUS",
+      "commit": "00ab4a892fffa72edc2899c9e069ac3caf41c9c7",
+      "path": "seals/current/admissorium-v060-terminal-closure-seal-0001.json",
+      "sha256": "4474019e71338ca1beb16fb7eefef2c00f957f7796a196a9cbe20e8631e2ef1b",
+      "bytes": 2764
+    },
+    {
+      "id": "chainlock-mainline-seal-0001",
+      "kind": "status closure seal",
+      "repository": "Verifrax/VERIFRAX-STATUS",
+      "commit": "00ab4a892fffa72edc2899c9e069ac3caf41c9c7",
+      "path": "seals/current/chainlock-mainline-seal-0001.json",
+      "sha256": "8b13dd618f0b23707b0e4f8a926cb2ca379b95388135d64aedbd97b145f64187",
+      "bytes": 2430
+    },
+    {
+      "id": "world-snapshot",
+      "kind": "signed projection snapshot",
+      "repository": "Verifrax/VERIFRAX-WWW",
+      "commit": "dc09284ed98c9f20979f2dc373d221f5d56e316f",
+      "path": "data/verifrax-observatory.json",
+      "sha256": "e53f5b5495d225d86c796cea50747cf28a057bdfcd7fd2bdb9644423e34d644a",
+      "bytes": 59698,
+      "page": "https://www.verifrax.net/"
+    },
+    {
+      "id": "world-attestation",
+      "kind": "projection attestation",
+      "repository": "Verifrax/VERIFRAX-WWW",
+      "commit": "dc09284ed98c9f20979f2dc373d221f5d56e316f",
+      "path": "data/projection-attestation.json",
+      "sha256": "80b007bb73d7a3b8542d73a59093528a437b3e7196bde0d7b46d4b1a0483a312",
+      "bytes": 2319,
+      "page": "https://www.verifrax.net/"
+    },
+    {
+      "id": "world-scene",
+      "kind": "world scene",
+      "repository": "Verifrax/VERIFRAX-WWW",
+      "commit": "dc09284ed98c9f20979f2dc373d221f5d56e316f",
+      "path": "next/assets/scene.js",
+      "sha256": "a670fb768b11cf15bc60442da3fa175e5966ce2a653135335e45b6df55c30941",
+      "bytes": 34211,
+      "page": "https://www.verifrax.net/"
+    },
+    {
+      "id": "proof-library",
+      "kind": "proof library",
+      "repository": "Verifrax/VERIFRAX-WWW",
+      "commit": "dc09284ed98c9f20979f2dc373d221f5d56e316f",
+      "path": "next/assets/proof.js",
+      "sha256": "f1198fd2525a7ebdf8df5a0f1366fccc21dedd5e57ab744aec7aee6136627ff1",
+      "bytes": 21313,
+      "page": "https://verify.verifrax.net/"
+    },
+    {
+      "id": "proof-schema",
+      "kind": "proof schema",
+      "repository": "Verifrax/VERIFRAX-WWW",
+      "commit": "dc09284ed98c9f20979f2dc373d221f5d56e316f",
+      "path": "next/proof.schema.json",
+      "sha256": "1f9d32bf31cf4e64324c62f3da4d01aa45737516f32f1d1fc55e2b85cf5f87cb",
+      "bytes": 2454,
+      "page": "https://verify.verifrax.net/"
+    }
+  ]
+}
