@@ -5,6 +5,11 @@
   "role": "archive",
   "title": "SIGILLARIUM Archive Surface",
   "description": "Archive reference surface for the VERIFRAX public perimeter. This surface publishes archive reference only. It does not publish proof, determine verification truth, issue authority, execute governed actions, or accept intake.",
+  "entry": {
+    "headline": "Check whether a file is in the archive.",
+    "promise": "Choose a file and learn whether its fingerprint is archived, or search the archived references by name. The file is hashed on your device and never uploaded. Free.",
+    "audience": "For teams that certify what they ship, and for anyone who must cite it later."
+  },
   "deployMode": "static-root",
   "adjacentHosts": {
     "Root": "https://www.verifrax.net",
